@@ -1,0 +1,7 @@
+<Bindings>
+	<Binding name="SHOWCONFIG" category="ReputationGuide">
+		if (keystate == "down") then
+			REP_OpenSettings()
+		end
+	</Binding>
+</Bindings>

@@ -1,0 +1,44 @@
+## Title: ReputationGuide |cffff7d0a(Classic)|r
+## IconTexture: Interface/Addons/ReputationGuide/assets/factions_logo_256x256
+## Name: ReputationGuide
+## Author: Tvlfrosty
+## Category: User Interface
+## Category-deDE: Benutzerinterface
+## Category-esES: Interfaz de usuario
+## Category-esMX: Interfaz de usuario
+## Category-frFR: Interface utilisateur
+## Category-itIT: Interfaccia utente
+## Category-koKR: 사용자 인터페이스
+## Category-ptBR: Interface do usuário
+## Category-ruRU: Интерфейс пользователя
+## Category-zhCN: 用户界面
+## Category-zhTW: 使用者介面
+## Description: ReputationGuide helps you manage your reputations by showing a more detailed reputation screen per faction.
+## Notes: ReputationGuide helps you manage your reputations.
+## Version: full-1.6.1-release
+## Interface: 11307, 11404, 11508, 11509
+## X-Curse-Project-ID: 657534
+## SavedVariables: REP_Data
+## SavedVariablesPerCharacter: REP_Suppressed
+## X-Discord: https://discord.gg/3zh4EFptta
+## URL: https://www.curseforge.com/wow/addons/reputation-guide
+
+# Locales
+locales/locale.xml
+
+# Data
+data/questdb.lua
+data/zones.lua
+data/mapping.lua
+data/content.lua
+
+# Core
+core/functions.lua
+core/variables.lua
+core/settings.lua
+core/addons.lua
+
+# UI
+UI/ReputationGuide.xml
+UI/ReputationGuideSkin.lua
+UI/ReputationGuideDetailFrame.lua
