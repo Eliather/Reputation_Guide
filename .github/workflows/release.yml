@@ -24,6 +24,11 @@ jobs:
           WAGO_API_KEY: ${{ secrets.WAGO_API_KEY }}
           WOWI_API_KEY: ${{ secrets.WOWI_API_KEY }}
 
+      - name: Trigger CurseForge Webhook
+        if: ${{ secrets.CURSEFORGE_WEBHOOK != '' }}
+        run: |
+          curl -s -X POST "${{ secrets.CURSEFORGE_WEBHOOK }}"
+
       - name: Send Discord Webhook Notification
         if: ${{ secrets.DISCORD_WEBHOOK != '' }}
         run: |
