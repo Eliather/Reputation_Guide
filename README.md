@@ -1,47 +1,38 @@
-# Reputation Guide
-A World of Warcraft addon to help you manage your reputation and Factions.
+# Reputation Guide (Classic Era Edition)
 
-## Issues
-#### For any issues please refer to the issues tab [https://github.com/tvlfrosty/Reputation_Guide/issues](https://github.com/tvlfrosty/Reputation_Guide/issues) or in the [#issues](https://discord.com/channels/1006569125449056317/1007076956489142294) channel in discord.
+A World of Warcraft Classic Era addon to help you manage your reputations and factions efficiently.
 
-## History/Base
-This addon is based on the addon RepHelper, that was initially based on Factionizer.
-
-
-RepHelper (Retail) on Github: <https://github.com/chawan/RepHelper>  
-RepHelper (Classic) on Github: <https://github.com/chawan/RepHelper_Classic>  
-RepHelper on Curse: <https://curseforge.com/wow/addons/rephelper>  
-Factionizer on Github: <https://github.com/gOOvER/Factionizer>  
-Factionizer on Curse: <https://curseforge.com/wow/addons/factionizer>
-
-I appreciate all the work done on these addons.
-
-## Additions/Changes
-The main change that was added on top of the existing RepHelper addon is the expansionIndex, this allows the addon to check for each faction exactly what reputaiton value is correct for the current version of the game, and when certain quests were added. This also allows the addon to check till when a certain faction is active.
-This also allows the addon to work for each version of the game, since the Blizzard API went through multiple changes through the years.
-Further additions were made to Classic/TBC factions/reputations to be more up to date, by adding more quests/dailes and reputation values.
-
-## Reason
-The main reason this addon was created was for the release of Wrath of the lich king Classic as this will break the current classic version of RepHelper that is no longer being updated.
-
-## Information Sources
-* [Classic Wowhead](http://classic.wowhead.com)
-* [TBC Wowhead](http://tbc.wowhead.com)
-* [Retail Wowhead](http://wowhead.com)
-
-## Contribute
-Contributions/Suggestions and bug reports/fixes to the addon are always welcome, to contribute you can make a [pull request](https://github.com/tvlfrosty/Reputation_Guide/pulls) or simply open a [new issue](https://github.com/tvlfrosty/Reputation_Guide/issues) in the repository.
-
-## Installation
-The easiest way to install this addon is via the CurseForge App, by either searching in the client, or via the [Curse website](https://www.curseforge.com/wow/addons/reputation-guide)  
-If you want to manually install this addon, extract the contents in this directory: PATH\World of Warcraft\\\_<game_version>\_\\Interface\AddOns\
+This edition is maintained by **Eliather** and specifically tailored, cleaned, and optimized for **World of Warcraft Classic Era (v1.15.9)**, including Season of Discovery (SoD) and Season of Mastery (SoM).
 
 ## Features
-This addon is made to help you reach Exalted with your factions by giving you calculated tips on how to obtain the rep most efficently.
+- **Detailed Reputation Frame**: Detailed breakdowns per faction directly integrated into the WoW UI.
+- **Efficient Rep Farming**: Shows calculated recommendations, quest turn-ins, and mob kills to reach Exalted efficiently.
+- **Classic Era 1.15.9 Ready**: Full support for Interface `11509` and Season of Discovery phases.
+- **Lightweight & Fast**: Non-Vanilla expansion code and data have been purged for optimal memory usage and instant load times.
 
-## Commands
-/rep help
-/reputations help
+## Issues & Bug Reports
+For any bug reports, issues, or suggestions, please visit the GitHub issues tab:
+[https://github.com/Eliather/Reputation_Guide/issues](https://github.com/Eliather/Reputation_Guide/issues)
+
+## History & Credits
+This addon is a fork of [Reputation_Guide by tvlfrosty](https://github.com/tvlfrosty/Reputation_Guide), which was based on *RepHelper* (by chawan) and *Factionizer* (by gOOvER).
+
+- **Reputation_Guide Original**: <https://github.com/tvlfrosty/Reputation_Guide>
+- **RepHelper (Classic)**: <https://github.com/chawan/RepHelper_Classic>
+- **Factionizer**: <https://github.com/gOOvER/Factionizer>
+
+Special thanks to all previous authors and contributors for their foundational work.
+
+## Installation
+### Manual Installation
+1. Download `ReputationGuide-v1.15.9.zip` from the [Latest Releases](https://github.com/Eliather/Reputation_Guide/releases).
+2. Extract the `ReputationGuide` folder into your World of Warcraft directory:
+   `...\World of Warcraft\_classic_era_\Interface\AddOns\`
+3. Restart WoW or reload your UI (`/reload`).
+
+## Slash Commands
+- `/rep help`
+- `/reputations help`
 
 ## License
-GPLv3: [https://www.gnu.org/licenses/gpl-3.0.en.html](https://www.gnu.org/licenses/gpl-3.0.en.html ) or see the [license file](https://github.com/tvlfrosty/Reputation_Guide/blob/master/LICENSE)
+GPLv3: [https://www/gnu.org/licenses/gpl-3.0.en.html](https://www.gnu.org/licenses/gpl-3.0.en.html) or see the [LICENSE file](https://github.com/Eliather/Reputation_Guide/blob/master/LICENSE).
