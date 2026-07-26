@@ -1,0 +1,33 @@
+name: Package & Release Addon
+
+on:
+  push:
+    tags:
+      - '*'
+  workflow_dispatch:
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Build & Package WoW Addon
+        uses: BigWigsMods/packager@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          WAGO_API_KEY: ${{ secrets.WAGO_API_KEY }}
+          WOWI_API_KEY: ${{ secrets.WOWI_API_KEY }}
+
+      - name: Send Discord Webhook Notification
+        if: ${{ secrets.DISCORD_WEBHOOK != '' }}
+        run: |
+          curl -H "Content-Type: application/json" \
+               -X POST \
+               -d '{"content": "🚀 **New ReputationGuide Release Published!**\nCheck out the latest version for WoW Classic Era on GitHub: https://github.com/${{ github.repository }}/releases/latest"}' \
+               "${{ secrets.DISCORD_WEBHOOK }}"

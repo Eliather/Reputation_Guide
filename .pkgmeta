@@ -1,0 +1,10 @@
+package-as: ReputationGuide
+enable-nolib-creation: no
+
+ignore:
+  - .github
+  - .git
+  - .gitignore
+  - .pkgmeta
+  - README.md
+  - CHANGELOG.md
